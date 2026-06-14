@@ -9,6 +9,8 @@ Now with more Golang!
 ![gogopher](http://glenda.cat-v.org/friends/gordon-the-gopher.png) 
 -----------
 
+![taco](http://i.imgur.com/OPKFC.gif)
+
 Compiling
 ============
 
